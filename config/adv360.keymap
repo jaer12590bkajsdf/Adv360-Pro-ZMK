@@ -95,11 +95,11 @@
 
         NUMBERS {
             bindings = <
-&none           &none   &none   &none   &none   &none   &none                                       &none      &none   &none   &none   &none   &none   &none
-&none           &none   &none   &none   &none   &none   &none                                       &none      &none   &none   &none   &none   &none   &kp DEL
-&none           &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &none     &none  &none      &none  &kp TAB  &none      &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &none
-&kp LEFT_SHIFT  &none   &none   &none   &none   &none                    &none      &none                      &none   &none   &none   &none   &none   &none
-&none           &none   &none   &none   &none           &kp BSPC  &none  &none      &none  &kp RET  &kp SPACE          &none   &none   &none   &none   &none
+&none           &none   &none   &none   &none   &none   &none                                       &none      &none   &none   &none       &none   &none   &none
+&none           &none   &none   &none   &none   &none   &none                                       &none      &none   &none   &none       &none   &none   &kp DEL
+&none           &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &none     &none  &none      &none  &kp TAB  &none      &kp N6  &kp N7  &kp N8      &kp N9  &kp N0  &none
+&kp LEFT_SHIFT  &none   &none   &none   &none   &none                    &none      &none                      &none   &none   &kp PERIOD  &none   &none   &none
+&none           &none   &none   &none   &none           &kp BSPC  &none  &none      &none  &kp RET  &kp SPACE          &none   &none       &none   &none   &none
             >;
         };
 
