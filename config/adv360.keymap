@@ -68,7 +68,7 @@
 &kp C_VOLUME_DOWN  &kp Q      &kp W      &kp E      &kp R      &kp T   &none                                                                                         &none        &kp Y   &kp U      &kp I   &kp O   &kp P   &kp DEL
 &none              &kp A      &kp S      &kp D      &kp F      &kp G   &none     &lt (8) LA(LC(LEFT_GUI))  &lt 9 ESCAPE      &kp LEFT_ALT      &mt LEFT_COMMAND TAB  &none        &kp H   &kp J      &kp K   &kp L   &none   &none
 &kp LSHFT          &kp Z      &kp X      &kp C      &kp V      &kp B                                       &kp LC(C)         &kp LEFT_CONTROL                                     &kp N   &kp M      &none   &none   &none   &none
-&lt (5) LC(SPACE)  &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)          &kp BSPC  &mo 4                     &mo 3             &mo 10            &kp ENTER             &lt 6 SPACE          &kp LG(F)  &none   &none   &none   &none
+&lt (5) LC(SPACE)  &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)          &kp BSPC  &mo 4                     &mo 10            &mo 3             &kp ENTER             &lt 6 SPACE          &kp LG(F)  &none   &none   &none   &none
             >;
         };
 
@@ -99,7 +99,7 @@
 &none           &none   &none   &none   &none   &none   &none                                       &none      &none   &none   &none       &none   &none   &kp DEL
 &none           &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &none     &none  &none      &none  &kp TAB  &none      &kp N6  &kp N7  &kp N8      &kp N9  &kp N0  &none
 &kp LEFT_SHIFT  &none   &none   &none   &none   &none                    &none      &none                      &none   &none   &kp PERIOD  &none   &none   &none
-&none           &none   &none   &none   &none           &kp BSPC  &none  &none      &none  &kp RET  &kp SPACE          &none   &none       &none   &none   &none
+&none           &none   &none   &none   &none           &kp BSPC  &mo 4  &none      &none  &kp RET  &kp SPACE          &none   &none       &none   &none   &none
             >;
         };
 
@@ -109,7 +109,7 @@
 &none      &kp LS(EXCL)   &kp LS(AT)    &kp LS(POUND)  &kp LS(DLLR)  &kp LS(PRCNT)  &none                                         &none      &kp LS(CARET)  &kp LS(AMPS)  &kp LS(STAR)  &kp LS(LBRC)  &kp LS(RBRC)  &kp DELETE
 &none      &kp GRAVE      &kp FSLH      &kp LS(COLON)  &kp MINUS     &kp LS(UNDER)  &none     &none  &none      &none  &kp TAB    &none      &kp LS(QMARK)  &kp COMMA     &kp DOT       &kp LS(LPAR)  &kp LS(RPAR)  &none
 &kp LSHFT  &kp LS(TILDE)  &kp LS(PLUS)  &kp LS(DQT)    &kp SQT       &kp SEMI                        &none      &none                        &kp LS(PIPE)   &kp EQUAL     &kp BSLH      &kp LBKT      &kp RBKT      &none
-&none      &none          &none         &none          &none                        &kp BSPC  &none  &none      &none  &kp ENTER  &kp SPACE                 &none         &none         &kp LS(LT)    &kp LS(GT)    &none
+&none      &none          &none         &none          &none                        &kp BSPC  &none  &none      &mo 3  &kp ENTER  &kp SPACE                 &none         &none         &kp LS(LT)    &kp LS(GT)    &none
             >;
         };
 
